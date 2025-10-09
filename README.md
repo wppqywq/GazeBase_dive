@@ -28,19 +28,6 @@ ds.download()
 which automatically download the dataset from 
 [Figshare - GazeBase v2.0](https://figshare.com/ndownloader/files/27039812).
 
-### scripts
-
-1. `gazebase_quickstart.ipynb`.
-
-    Quick exploration and plots. Scans metadata, plotter for individual files to become familiar with data.
-
-    Recommand to download data in  `/data/gazebase/` before.
-
-2. `general_data.ipynb`
-
-    Build lightweight caches, to prevent jupyter core crash due to memory pressure. Outputs will be written to `_cache/`.
-
-    Once reusable caches built, futher plotter that study the trend of full dataset can read and load the cache.
 
 
 ### layout
@@ -48,11 +35,8 @@ which automatically download the dataset from
   - `definition.json` - dataset definition and filename pattern
   - `downloads/` - optional zip location
   - `raw/` - extracted CSV files per subject, round, session, task
-- `_cache/`
-  - `pupil/` `velocity/` `xy/` - compressed shards
-  - `pupil_summary.csv.gz` `velocity_summary.csv.gz`
-- `general_data.ipynb` - cache builder and group plots
-- `gazebase_quickstart.ipynb` - single file demo and small comparisons
+- `_cache/`: compressed caches and processed data table.
+- main notebook (last update Oct 09): `ver2.ipynb`, before running it we should build the subject table using `./build_params_all.py`.
 
 ### Introduce the dataset
 
